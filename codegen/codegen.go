@@ -3,8 +3,8 @@ package codegen
 import (
 	"context"
 
-	"github.com/sqlc-dev/plugin-sdk-go/internal/rpc"
-	pb "github.com/sqlc-dev/plugin-sdk-go/plugin"
+	"github.com/newmo-oss/sqlc-plugin-sdk-go/internal/rpc"
+	pb "github.com/newmo-oss/sqlc-plugin-sdk-go/plugin"
 )
 
 type Handler func(context.Context, *pb.GenerateRequest) (*pb.GenerateResponse, error)
